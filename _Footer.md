@@ -1,3 +1,1 @@
----
-
-**WILP MTech AI/ML Knowledge Base** | Built with 📚 and 💡
+_WILP MTech AI/ML Knowledge Base_
