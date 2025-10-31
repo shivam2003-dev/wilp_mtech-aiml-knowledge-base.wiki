@@ -7,16 +7,20 @@
 
 A system of equations can be written as:
 
-\[
+$$
 A\mathbf{x} = \mathbf{b}
-\]
+$$
 
 where  
+
 - **A** → coefficient matrix  
 - **x** → vector of variables  
 - **b** → constants vector  
 
+---
+
 ### ✳️ Types of Solutions
+
 | Type | Meaning | Matrix Condition |
 |------|----------|------------------|
 | **Unique** | Exactly one solution | Pivot in every variable column |
@@ -63,30 +67,45 @@ A **free variable** is a variable that does **not** have a pivot in its column.
 It can take **any value** (usually represented by a parameter like `t` or `s`).
 
 ### 🧮 Example
+
 From the RREF:
-\[
+
+$$
 \begin{bmatrix}
-1 & 3 & 0 | -5\\
-0 & 0 & 1 | 3
+1 & 3 & 0 & | & -5 \\
+0 & 0 & 1 & | & 3
 \end{bmatrix}
-\]
+$$
 
-Variables: \(x_1, x_2, x_3\)
+Variables: $x_1, x_2, x_3$
 
-- Pivots: col 1 → \(x_1\), col 3 → \(x_3\)  
-- Free variable: \(x_2 = t\)
+- Pivots → column 1 ($x_1$), column 3 ($x_3$)  
+- Free variable → $x_2 = t$
 
-So,
-\[
+So:
+
+$$
 x_1 = -5 - 3t, \quad x_3 = 3
-\]
+$$
 
 Vector form:
-\[
+
+$$
 \mathbf{x} =
-\begin{bmatrix}-5\\0\\3\end{bmatrix}
-+ t\begin{bmatrix}-3\\1\\0\end{bmatrix}, \quad t \in \mathbb{R}
-\]
+\begin{bmatrix}
+-5 \\
+0 \\
+3
+\end{bmatrix}
++
+t
+\begin{bmatrix}
+-3 \\
+1 \\
+0
+\end{bmatrix},
+\quad t \in \mathbb{R}
+$$
 
 ➡️ Each **free variable** adds one **dimension** (a line, plane, etc.) to the solution set.
 
@@ -94,10 +113,14 @@ Vector form:
 
 ## ⚖️ 5️⃣ Homogeneous Systems
 
-A system of the form \(A\mathbf{x} = 0\)
+A system of the form:
 
-- Always has the **trivial solution** \( \mathbf{x} = 0 \)
-- If there are **free variables**, then there are **infinitely many (nontrivial)** solutions
+$$
+A\mathbf{x} = 0
+$$
+
+- Always has the **trivial solution** ($\mathbf{x} = 0$)  
+- If there are **free variables**, then there are **infinitely many (non-trivial)** solutions  
 
 The solution set is a **subspace** (line, plane, etc.) through the origin.
 
@@ -126,8 +149,8 @@ REF and RREF **simplify** a data or coefficient matrix to reveal:
 
 ### 🔍 Why It Matters in ML
 
-| Concept | Meaning | Machine Learning Insight |
-|----------|----------|---------------------------|
+| Concept | Meaning | Machine-Learning Insight |
+|----------|----------|--------------------------|
 | **Pivot columns** | Independent variables/features | Identify useful features |
 | **Free variables** | Redundant/dependent features | Detect multicollinearity |
 | **Rank (# of pivots)** | Effective information content | Measures data dimensionality |
@@ -139,10 +162,10 @@ REF and RREF **simplify** a data or coefficient matrix to reveal:
 
 | Example | REF/RREF Role |
 |----------|---------------|
-| **Linear Regression** | Solving \(A^TAx = A^Tb\) uses elimination (RREF idea) |
+| **Linear Regression** | Solving $A^TAx = A^Tb$ uses elimination (RREF idea) |
 | **Feature Selection** | Detects redundant or correlated features |
-| **PCA (Dimensionality Reduction)** | Finds independent "pivot" directions |
-| **Neural Networks** | Rank of weight matrices shows info capacity |
+| **PCA (Dimensionality Reduction)** | Finds independent “pivot” directions |
+| **Neural Networks** | Rank of weight matrices shows information capacity |
 | **Data Cleaning** | Removes duplicate features or dependent rows |
 
 ---
@@ -153,11 +176,12 @@ REF and RREF **simplify** a data or coefficient matrix to reveal:
 - **Pivot columns** = essential, independent features  
 - **Free variables** = redundant or dependent features  
 - **Rank (number of pivots)** = true dimensionality of data  
-- In ML, this helps:
-  - Build stable regression models  
-  - Detect redundant features  
-  - Reduce data dimensionality  
-  - Understand whether a system is solvable uniquely
+
+In machine learning this helps:
+- Build stable regression models  
+- Detect redundant features  
+- Reduce data dimensionality  
+- Understand whether a system is solvable uniquely  
 
 ---
 
@@ -165,10 +189,10 @@ REF and RREF **simplify** a data or coefficient matrix to reveal:
 
 | Concept | Formula | Meaning |
 |----------|----------|----------|
-| Rank(A) | # of pivots | Measures independence |
-| Free variables | `n − rank(A)` | # of parameters in general solution |
-| Unique solution | rank(A) = n | One exact solution |
-| Infinite solutions | rank(A) < n (consistent) | Many solutions |
+| **Rank(A)** | number of pivots | Measures independence |
+| **Free variables** | $n - \text{rank}(A)$ | # of parameters in general solution |
+| **Unique solution** | rank(A) = n | One exact solution |
+| **Infinite solutions** | rank(A) < n (consistent) | Many solutions |
 
 ---
 
