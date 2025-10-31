@@ -43,6 +43,7 @@ A matrix is in **echelon form** if:
 
 ### 🔹 Reduced Row-Echelon Form (RREF)
 A matrix in echelon form is **reduced** if it also satisfies:
+
 4. Each leading entry is **1**  
 5. Each leading 1 is the **only nonzero entry** in its column  
 
