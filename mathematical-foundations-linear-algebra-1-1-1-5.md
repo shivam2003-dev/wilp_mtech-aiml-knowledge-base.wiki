@@ -1,6 +1,8 @@
 # 🧮 Linear Algebra Summary Notes  
 ### (Lay, Sections 1.1–1.5 — Systems, Row Reduction, and Solution Sets)
 
+[← Back to Mathematical Foundations](Mathematical-Foundations) | [🏠 Home](Home)
+
 ---
 
 ## 📘 1️⃣ Systems of Linear Equations

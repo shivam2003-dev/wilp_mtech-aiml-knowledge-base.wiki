@@ -1,5 +1,9 @@
 # 🔬 Principal Component Analysis (PCA)
 
+[← Back to Machine Learning](Machine-Learning) | [🏠 Home](Home)
+
+---
+
 ## ⚙️ What `.fit()` does
 
 **`pca.fit()`** = *"Learn" from the data.*
