@@ -164,7 +164,7 @@ REF and RREF **simplify** a data or coefficient matrix to reveal:
 |----------|---------------|
 | **Linear Regression** | Solving $A^TAx = A^Tb$ uses elimination (RREF idea) |
 | **Feature Selection** | Detects redundant or correlated features |
-| **PCA (Dimensionality Reduction)** | Finds independent “pivot” directions |
+| **PCA (Dimensionality Reduction)** | Finds independent "pivot" directions |
 | **Neural Networks** | Rank of weight matrices shows information capacity |
 | **Data Cleaning** | Removes duplicate features or dependent rows |
 
@@ -196,6 +196,6 @@ In machine learning this helps:
 
 ---
 
-> 🧠 **Think of RREF as the “X-ray” of your data or equations:**  
+> 🧠 **Think of RREF as the "X-ray" of your data or equations:**  
 > It reveals the independent skeleton of information hiding inside your matrix.  
 > Machine learning uses these same ideas to understand, compress, and clean data.
