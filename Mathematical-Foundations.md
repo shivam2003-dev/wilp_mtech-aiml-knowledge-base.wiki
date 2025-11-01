@@ -16,6 +16,12 @@ Core mathematical concepts essential for AI and ML, including linear algebra, ca
   - Homogeneous Systems
   - REF & RREF in Machine Learning
 
+- **[System of Two Linear Equations (2 Variables)](mathematical-foundations-system-two-linear-equations)**
+  - Problem Statement
+  - Four Approaches: Determinant, Row Reduction, Graphical, Rank Method
+  - Examples with Solutions
+  - Python Implementation
+
 ---
 
 ## 📚 Future Sections

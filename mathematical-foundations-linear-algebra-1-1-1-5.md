@@ -7,83 +7,6 @@
 
 ## 📘 1️⃣ Systems of Linear Equations
 
-### System of Two Linear Equations (2 Variables)
-
-A system of two linear equations in two variables can be written as:
-
-$$
-\begin{align}
-a_{11}x_1 + a_{12}x_2 &= b_1 \\
-a_{21}x_1 + a_{22}x_2 &= b_2
-\end{align}
-$$
-
-Or in matrix form:
-
-$$
-\begin{bmatrix}
-a_{11} & a_{12} \\
-a_{21} & a_{22}
-\end{bmatrix}
-\begin{bmatrix}
-x_1 \\
-x_2
-\end{bmatrix}
-=
-\begin{bmatrix}
-b_1 \\
-b_2
-\end{bmatrix}
-$$
-
-Where:
-- $a_{ij}$ → coefficients (where $i$ is the equation number, $j$ is the variable number)
-- $x_1, x_2$ → variables to be solved
-- $b_1, b_2$ → constants on the right-hand side
-
-#### Geometric Interpretation
-
-- **Unique solution**: Two lines intersect at one point
-- **No solution**: Two lines are parallel (never intersect)
-- **Infinite solutions**: Two lines are identical (coincident)
-
-#### Example: Unique Solution
-
-$$
-\begin{align}
-2x + 3y &= 7 \\
-x - y &= 1
-\end{align}
-$$
-
-Solving gives: $x = 2$, $y = 1$ (unique intersection point).
-
-#### Example: No Solution
-
-$$
-\begin{align}
-2x + 3y &= 7 \\
-2x + 3y &= 10
-\end{align}
-$$
-
-These are parallel lines with the same slope but different $y$-intercepts → **No solution** (inconsistent system).
-
-#### Example: Infinite Solutions
-
-$$
-\begin{align}
-2x + 3y &= 7 \\
-4x + 6y &= 14
-\end{align}
-$$
-
-The second equation is a multiple of the first → **Infinite solutions** (same line, dependent system).
-
----
-
-### General System Notation
-
 A system of equations can be written as:
 
 $$
@@ -103,7 +26,7 @@ where
 | Type | Meaning | Matrix Condition |
 |------|----------|------------------|
 | **Unique** | Exactly one solution | Pivot in every variable column |
-| **No solution** | Inconsistent equations | Row `[0 0 0 \| c]` where $c \neq 0$ |
+| **No solution** | Inconsistent equations | Row `[0 0 0 | c]` (c ≠ 0) |
 | **Infinite** | Many solutions | At least one free variable |
 
 ---
@@ -120,7 +43,6 @@ A matrix is in **echelon form** if:
 
 ### 🔹 Reduced Row-Echelon Form (RREF)
 A matrix in echelon form is **reduced** if it also satisfies:
-
 4. Each leading entry is **1**  
 5. Each leading 1 is the **only nonzero entry** in its column  
 
@@ -152,8 +74,8 @@ From the RREF:
 
 $$
 \begin{bmatrix}
-1 & 3 & 0 & \mid & -5 \\
-0 & 0 & 1 & \mid & 3
+1 & 3 & 0 & | & -5 \\
+0 & 0 & 1 & | & 3
 \end{bmatrix}
 $$
 
@@ -270,9 +192,9 @@ In machine learning this helps:
 | Concept | Formula | Meaning |
 |----------|----------|----------|
 | **Rank(A)** | number of pivots | Measures independence |
-| **Free variables** | $n - \text{rank}(A)$ | Number of parameters in general solution |
-| **Unique solution** | $\text{rank}(A) = n$ | One exact solution |
-| **Infinite solutions** | $\text{rank}(A) < n$ (consistent) | Many solutions |
+| **Free variables** | $n - \text{rank}(A)$ | # of parameters in general solution |
+| **Unique solution** | rank(A) = n | One exact solution |
+| **Infinite solutions** | rank(A) < n (consistent) | Many solutions |
 
 ---
 

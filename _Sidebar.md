@@ -15,6 +15,7 @@
 
 _Section 1_
 - [Linear Algebra 1.1-1.5](mathematical-foundations-linear-algebra-1-1-1-5)
+- [System of Two Linear Equations](mathematical-foundations-system-two-linear-equations)
 
 ---
 
