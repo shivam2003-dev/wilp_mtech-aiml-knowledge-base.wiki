@@ -26,7 +26,7 @@ where
 | Type | Meaning | Matrix Condition |
 |------|----------|------------------|
 | **Unique** | Exactly one solution | Pivot in every variable column |
-| **No solution** | Inconsistent equations | Row `[0 0 0 | c]` (c ≠ 0) |
+| **No solution** | Inconsistent equations | Row $[0 \; 0 \; 0 \mid c]$ where $c \neq 0$ |
 | **Infinite** | Many solutions | At least one free variable |
 
 ---
